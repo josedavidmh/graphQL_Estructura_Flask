@@ -1,0 +1,36 @@
+## Consulta sin parametro
+query {
+  hello
+}
+
+## Consulta con parametro
+query {
+  hello(name: "José")
+}
+
+## Listar productos
+query {
+  listarProductos {
+    id
+    nombre
+    precio
+  }
+}
+
+## Consultar por id
+query {
+  productoPorId(id: 1) {
+    nombre
+    precio
+  }
+}
+
+## Crear producto
+mutation {
+  crearProducto(nombre: "Papa", precio: 900) {
+    id
+    nombre
+    precio
+  }
+}
+
